@@ -1,0 +1,12 @@
+# Local configuration
+config/config.php
+config/db.php
+
+# Temporary files
+test.php
+
+# Editor and system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
